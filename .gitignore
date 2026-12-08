@@ -1,0 +1,6 @@
+# 데이터는 재배포 조건 때문에 올리지 않음 → download_data.py
+data/
+*.zip
+__pycache__/
+*.log
+.ipynb_checkpoints/
